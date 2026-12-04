@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:01:27.386Z",
+  "updated": "2026-12-04T14:11:24.287Z",
   "source": "Federal Reserve Bank of St. Louis (FRED)",
   "sourceUrl": "https://fred.stlouisfed.org",
   "rates": {
@@ -27,9 +27,8 @@
     "mortgage30": {
       "value": "7.21",
       "label": "30-Year Mortgage",
-      "date": "2026-11-25",
+      "date": "2026-12-03",
       "history": [
-        6.76,
         6.95,
         7.03,
         7.28,
@@ -40,6 +39,7 @@
         7.18,
         7.11,
         7.28,
+        7.21,
         7.21
       ],
       "fredSeriesId": "MORTGAGE30US",
