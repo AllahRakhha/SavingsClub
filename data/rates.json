@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:49:48.819Z",
+  "updated": "2026-12-10T21:47:16.288Z",
   "source": "Federal Reserve Bank of St. Louis (FRED)",
   "sourceUrl": "https://fred.stlouisfed.org",
   "rates": {
@@ -25,11 +25,10 @@
       "fredUrl": "https://fred.stlouisfed.org/series/FEDFUNDS"
     },
     "mortgage30": {
-      "value": "7.21",
+      "value": "7.23",
       "label": "30-Year Mortgage",
-      "date": "2026-12-03",
+      "date": "2026-12-10",
       "history": [
-        6.95,
         7.03,
         7.28,
         7.4,
@@ -40,7 +39,8 @@
         7.11,
         7.28,
         7.21,
-        7.21
+        7.21,
+        7.23
       ],
       "fredSeriesId": "MORTGAGE30US",
       "fredUrl": "https://fred.stlouisfed.org/series/MORTGAGE30US"
@@ -67,11 +67,10 @@
       "fredUrl": "https://fred.stlouisfed.org/series/PSAVERT"
     },
     "inflation": {
-      "value": "4.08",
+      "value": "3.73",
       "label": "Inflation (CPI)",
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "history": [
-        3,
         2.83,
         2.66,
         3.32,
@@ -81,7 +80,8 @@
         3.54,
         3.71,
         4.02,
-        4.08
+        4.08,
+        3.73
       ],
       "fredSeriesId": "CPIAUCSL",
       "fredUrl": "https://fred.stlouisfed.org/series/CPIAUCSL"
