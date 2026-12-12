@@ -6,12 +6,22 @@
 <atom:link href="https://savingsclub.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Free personal finance education, calculators, and money guides for Americans in every state.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 04 Dec 2026 21:18:05 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 06:16:30 GMT</lastBuildDate>
 <image>
 <url>https://savingsclub.com/img/sc-logo-full.png</url>
 <title>SavingsClub Blog</title>
 <link>https://savingsclub.com/blog/</link>
 </image>
+  <item>
+    <title>Complete guide to balance transfers and saving on interest</title>
+    <link>https://savingsclub.com/blog/complete-guide-to-balance-transfers-and-saving-on-interest/</link>
+    <guid isPermaLink="true">https://savingsclub.com/blog/complete-guide-to-balance-transfers-and-saving-on-interest/</guid>
+    <pubDate>Sat, 12 Dec 2026 06:16:30 GMT</pubDate>
+    <category>Credit Cards</category>
+    <description><![CDATA[You're carrying $6,000 in credit card debt at 24% APR. That's roughly $1,440 per year in interest charges, or $120 every single month, going directly to the card issuer. You're not paying down the principal.]]></description>
+    <enclosure url="https://images.unsplash.com/photo-1597253925798-233e0f8077ba?ixid=M3w5NjMyOTN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwNTYxOTB8&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=75&amp;auto=format" type="image/jpeg" />
+    <media:content url="https://images.unsplash.com/photo-1597253925798-233e0f8077ba?ixid=M3w5NjMyOTN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwNTYxOTB8&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=75&amp;auto=format" medium="image" />
+  </item>
   <item>
     <title>Debt snowball vs debt avalanche: Which method wins</title>
     <link>https://savingsclub.com/blog/debt-snowball-vs-debt-avalanche-which-method-wins/</link>
