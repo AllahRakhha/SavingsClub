@@ -6,12 +6,22 @@
 <atom:link href="https://savingsclub.com/rss.xml" rel="self" type="application/rss+xml" />
 <description>Free personal finance education, calculators, and money guides for Americans in every state.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 12 Dec 2026 06:16:30 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:25:19 GMT</lastBuildDate>
 <image>
 <url>https://savingsclub.com/img/sc-logo-full.png</url>
 <title>SavingsClub Blog</title>
 <link>https://savingsclub.com/blog/</link>
 </image>
+  <item>
+    <title>Take-home pay explained: Understanding your paycheck</title>
+    <link>https://savingsclub.com/blog/take-home-pay-explained-understanding-your-paycheck/</link>
+    <guid isPermaLink="true">https://savingsclub.com/blog/take-home-pay-explained-understanding-your-paycheck/</guid>
+    <pubDate>Wed, 23 Dec 2026 19:25:19 GMT</pubDate>
+    <category>Housing</category>
+    <description><![CDATA[You landed a job paying $55,000 a year. You do the math: $55,000 divided by 26 paychecks equals about $2,115 per paycheck. Then the first check hits your bank account and it's $1,580.]]></description>
+    <enclosure url="https://images.unsplash.com/photo-1494888427482-242d32babc0b?ixid=M3w5NjMyOTN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNTM5MTl8&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=75&amp;auto=format" type="image/jpeg" />
+    <media:content url="https://images.unsplash.com/photo-1494888427482-242d32babc0b?ixid=M3w5NjMyOTN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNTM5MTl8&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=75&amp;auto=format" medium="image" />
+  </item>
   <item>
     <title>Complete guide to balance transfers and saving on interest</title>
     <link>https://savingsclub.com/blog/complete-guide-to-balance-transfers-and-saving-on-interest/</link>
